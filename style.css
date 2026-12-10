@@ -1,0 +1,521 @@
+@import url('https://fonts.googleapis.com/css2?family=Headland+One&display=swap');
+*{
+    box-sizing: border-box;
+}
+
+.headland-one-regular {
+  font-family: "Headland One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+header{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:  hsl(226.6667deg 46.1538% 15.2941%);
+    margin: 0;
+    flex-direction: column;  
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+
+    
+}
+
+header nav ul{
+    display: flex;
+    background: #141c38;
+    border-width: 3px;
+    list-style: none;
+    flex-direction: row;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+    
+}
+
+
+header nav ul li a{
+    display: flex;
+    border: 2px solid #FFC068;
+    color: #E8E9F3;
+    padding: 3px 15px;
+    font-size: 24px;
+    background-color: #141C38;
+    text-decoration: none;
+    align-items: center;
+    gap: 5px;
+    
+    
+}
+
+header nav ul li a:hover{
+    background-color: #404895;
+    transition: background-color 0.3s ease;
+}
+
+.LogoT{
+height: 110px;
+padding: 20;
+}
+  
+.title{
+    color:  #FFC068;
+    font-size: 32px;
+    text-align: center;
+    letter-spacing: 13.8px;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+}
+
+.Hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFC068;
+}
+.Card1B{
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(180deg, #384F9E 0%, #141C38 100%);
+    padding: 20px;
+    padding-left: 30px;
+    gap: 150px;
+    position: relative;
+    overflow: hidden;
+}
+.Card1a{
+    width: 699px;
+    height: 741px;
+    background: hsl(226.6667deg 47.3684% 14.902%);
+    border: 1px solid hsl(232deg 0% 100%);
+    flex-direction: column;
+    border-radius: 0 11px;
+    box-shadow: 0 -1px 22.1px 3px #E8E9F3;
+    text-align: center;
+}
+.About{
+    color: #FFC068;
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: 36px;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.Card1a:hover{
+    background-color: #404895;
+    transition: background-color 0.3s ease;
+}
+.AD{
+    height: 490px;
+    color: #FFC068;
+    text-align: left; 
+    align-self: stretch;
+    font-size: 36px;
+    line-height: 70px;
+    font-style: normal;
+    padding: 20px;
+
+}
+.Button1{
+    padding: 10px 50px;
+    height: 60px;
+    background-color:  #FFC068;
+    font-size: 32px;
+    color: #141C38;
+    border-color: #141C38;
+    border-radius: 3px;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.Button1:hover{
+    background-color: #FFD293;
+    transition: background-color 0.3s ease;
+}
+.Donate{
+    display: flex;
+    align-items: center;
+    background-color: #141C38;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    transform: translateX(70%);
+    color: #E8E9F3;
+    border-radius: 47px 0 0 47px;
+    padding: 10px 10px 10px 17px;
+    gap: 50px;
+    font-size: 36px;
+    box-shadow: 0 0 36.2px 3px #FFF;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+.Donate:hover{
+    transform: translateX(0);
+    transition: transform 0.3s ease;
+}
+.BT{
+    display: flex;
+    background-color: #FFC068;
+    color: #141C38;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 119px;
+    margin-top: 0;
+    font-size: 46px;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.Cards{
+    display: grid;
+    place-items: center;
+    grid-template-columns: 1fr 1fr;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 0 auto;
+    gap: 30px;
+    max-width: 1100px;
+
+}
+
+.P{
+    display: flex;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    flex-grow: 1;
+    color: #E8E9F3;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 30px;
+    padding: 5px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease;
+}
+.Card:hover .P{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+}
+.Card2:hover .P{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+}
+.Card3:hover .P{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+}
+.Card4:hover .P{
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease;
+}
+
+.Card{
+    display: flex;
+    flex-direction: column;    
+    border-radius: 0 0 38px 38px;
+    overflow: hidden;
+    height: 398px;
+    background-image: url(Article\ 1.png);
+    position: relative;
+    width: 535px;
+}
+.Card h2{
+    display: flex;
+    align-items: center;
+    color: #FFC068;
+    justify-content: center;
+    background-color: #141C38;
+    height: 81px;
+    margin: 0;
+}
+.Cards h2:hover{    
+    background-color: #404895;
+    transition: background-color 0.3s ease;
+
+}
+.Card a{
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 197px;
+    padding: 10px 0;
+    background-color: #141C38;
+    color: #E8E9F3;
+    border: solid #FFC068 2px;
+    text-decoration: none;
+
+}
+.Cards a:hover{
+    background-color: #404895;
+    transition: background-color 0.3s ease;
+}
+.Card2{
+    display: flex;
+    flex-direction: column;    
+    border-radius: 0 0 38px 38px;
+    overflow: hidden;
+    height: 398px;
+    background-image: url(Article\ 2.png);
+    position: relative;
+    width: 535px;
+    
+}
+
+
+.Card2 h2{
+    display: flex;
+    align-items: center;
+    color: #FFC068;
+    justify-content: center;
+    background-color: #141C38;
+    height: 81px;
+    margin: 0;
+}
+.Card2 a{
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 197px;
+    padding: 10px 0;
+    background-color: #141C38;
+    color: #E8E9F3;
+    border: solid #FFC068 2px;
+    text-decoration: none;
+
+}
+.Card3{
+    display: flex;
+    flex-direction: column;    
+    border-radius: 0 0 38px 38px;
+    overflow: hidden;
+    height: 398px;
+    background-image: url(Article\ 3.png);
+    position: relative;
+    width: 535px;
+}
+
+.Card3 h2{
+    display: flex;
+    align-items: center;
+    color: #FFC068;
+    justify-content: center;
+    background-color: #141C38;
+    height: 81px;
+    margin: 0;
+}
+.Card3 a{
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 197px;
+    padding: 10px 0;
+    background-color: #141C38;
+    color: #E8E9F3;
+    border: solid #FFC068 2px;
+    text-decoration: none;
+
+}
+.Card4{
+    display: flex;
+    flex-direction: column;    
+    border-radius: 0 0 38px 38px;
+    overflow: hidden;
+    height: 398px;
+    background-image: url(Article4.png);
+    position: relative;
+    width: 535px;
+}
+
+.Card4 h2{
+    display: flex;
+    align-items: center;
+    color: #FFC068;
+    justify-content: center;
+    background-color: #141C38;
+    height: 81px;
+    margin: 0;
+}
+.Card4 a{
+    display: block;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    width: 197px;
+    padding: 10px 0;
+    background-color: #141C38;
+    color: #E8E9F3;
+    border: solid #FFC068 2px;
+    text-decoration: none;
+
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    background-color: #FFC068;
+    font-size: 20px;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+    gap: 50px;
+    margin: 0;
+    padding: 25px;
+}
+
+.Email-Phone{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    text-decoration: underline;
+    padding-right: 30px;
+    color: #141C38;
+}
+
+.Email-Phone p:hover{
+    color: #404895;
+    transition: background-color 0.3s ease;
+}
+
+.Socials{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    margin-top: 50px;
+    padding-right: 138px;
+
+}
+.Socials:hover{
+    
+    transition: background-color 0.3s ease;
+}
+
+.QC h2{
+    text-align: center;
+}
+
+.QL{
+    display: flex;
+}
+
+.Quicklinks1{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding-bottom: 30px;
+    padding-right: 60px;
+}
+.Quicklinks1 a{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #141C38;
+}
+.Quicklinks1 a:hover{
+    color: #404895;
+    transition: background-color 0.3s ease;
+}
+.Quicklinks2{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding-bottom: 30px;
+    padding-right: 60px;
+}
+.Quicklinks2 a{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #141C38;
+}
+.Quicklinks2 a:hover{
+    color: #404895;
+    transition: background-color 0.3s ease;
+}
+.Quicklinks3{
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding-bottom: 30px;
+    padding-right: 60px;
+}
+.Quicklinks3 a{
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #141C38;
+}
+.Quicklinks3 a:hover{
+    color: #404895;
+    transition: background-color 0.3s ease;
+}
+.AT{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #141C38;
+    height: 499px;
+    background: linear-gradient(180deg, #384F9E 0%, #141C38 100%);
+    padding: 20px;
+}
+.TitleBox{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+    background-color: #FFC068;
+    font-family: "Headland One", serif;
+    font-size: 32px;
+    letter-spacing: 18%;
+
+}
+.ContentA{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 190px;
+    font-family: "Headland One", serif;
+    font-size: 28px;
+    font-family: "Headland One", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.CardB{
+    background-color: #384F9E;
+    padding: 0 0 50px;
+}
+.TitleBox p{
+    font-size: 20px;
+    margin: 0;
+}
